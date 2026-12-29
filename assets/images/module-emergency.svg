@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="应急储备：雨伞、盾牌与储备硬币">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6b7a"/><stop offset="1" stop-color="#1c4350"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".13"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#dots)"/>
+<circle cx="1040" cy="96" r="210" fill="#ffffff" opacity=".07"/>
+<circle cx="96" cy="616" r="170" fill="#ffffff" opacity=".06"/>
+<ellipse cx="600" cy="548" rx="380" ry="52" fill="#000000" opacity=".14"/>
+<g transform="translate(600 320) scale(1.22)">
+<g transform="translate(-120 -40)">
+<path d="M-200-40a200 200 0 0 1 400 0c-34-34-66-34-100 0-34-34-66-34-100 0-34-34-66-34-100 0-34-34-66-34-100 0Z" fill="#e2b264"/>
+<path d="M0-40v200c0 26 34 34 54 8" stroke="#f6efe1" stroke-width="14" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(170 20) scale(1.05)">
+<path d="M0-120 88-88v72C88 36 46 82 0 104-46 82-88 36-88-32v-72Z" fill="#f6efe1"/>
+<path d="M-36 6 12 50 56-28" stroke="#e2b264" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+<ellipse cx="-10" cy="160" rx="46" ry="16.56" fill="#e2b264"/>
+<ellipse cx="-10" cy="147.12" rx="46" ry="16.56" fill="#e2b264" stroke="#c9923f" stroke-width="3.68"/>
+<path d="M-21.96 147.12h23.92M-10 137v21.16" stroke="#c9923f" stroke-width="5.06" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="-10" cy="144.36" rx="46" ry="16.56" fill="#e2b264"/>
+<ellipse cx="-10" cy="131.48000000000002" rx="46" ry="16.56" fill="#e2b264" stroke="#c9923f" stroke-width="3.68"/>
+<path d="M-21.96 131.48000000000002h23.92M-10 121.36000000000001v21.16" stroke="#c9923f" stroke-width="5.06" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="-10" cy="128.72" rx="46" ry="16.56" fill="#e2b264"/>
+<ellipse cx="-10" cy="115.84" rx="46" ry="16.56" fill="#e2b264" stroke="#c9923f" stroke-width="3.68"/>
+<path d="M-21.96 115.84h23.92M-10 105.72v21.16" stroke="#c9923f" stroke-width="5.06" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="-10" cy="113.08" rx="46" ry="16.56" fill="#e2b264"/>
+<ellipse cx="-10" cy="100.2" rx="46" ry="16.56" fill="#e2b264" stroke="#c9923f" stroke-width="3.68"/>
+<path d="M-21.96 100.2h23.92M-10 90.08v21.16" stroke="#c9923f" stroke-width="5.06" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

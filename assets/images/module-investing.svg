@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="储蓄与投资：复利增长曲线与植物">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f6b3a"/><stop offset="1" stop-color="#25461f"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".13"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#dots)"/>
+<circle cx="1040" cy="96" r="210" fill="#ffffff" opacity=".07"/>
+<circle cx="96" cy="616" r="170" fill="#ffffff" opacity=".06"/>
+<ellipse cx="600" cy="548" rx="380" ry="52" fill="#000000" opacity=".14"/>
+<g transform="translate(600 330) scale(1.22)">
+<path d="M-330 120h660v20h-660Z" fill="#f6efe1" opacity=".35"/>
+<path d="M-310 100C-180 100-180-30-60-30S60-150 170-150 290-210 320-246" stroke="#e2b264" stroke-width="20" fill="none" stroke-linecap="round"/>
+<rect x="-238" y="40" width="76" height="120" rx="14" fill="#f6efe1" opacity="0.35"/><rect x="-98" y="-18" width="76" height="178" rx="14" fill="#f6efe1" opacity="0.51"/><rect x="42" y="-76" width="76" height="236" rx="14" fill="#f6efe1" opacity="0.6699999999999999"/><rect x="182" y="-134" width="76" height="294" rx="14" fill="#f6efe1" opacity="0.83"/>
+<circle cx="320" cy="-246" r="22" fill="#e2b264"/>
+<g transform="translate(-330 130) scale(1)">
+<path d="M0 0C0-40-6-84 4-128" stroke="#1c3b1a" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M0-42C-28-56-44-84-38-108-12-98 2-72 0-42Z" fill="#a9d3a0"/>
+<path d="M2-70C30-86 46-114 40-140 14-128 0-100 2-70Z" fill="#a9d3a0" opacity=".85"/>
+<path d="M2-104C-16-118-24-140-18-158-2-146 4-124 2-104Z" fill="#a9d3a0" opacity=".7"/>
+</g>
+<g>
+<ellipse cx="300" cy="130" rx="44" ry="15.84" fill="#e2b264"/>
+<ellipse cx="300" cy="117.68" rx="44" ry="15.84" fill="#e2b264" stroke="#c9923f" stroke-width="3.52"/>
+<path d="M288.56 117.68h22.880000000000003M300 108v20.240000000000002" stroke="#c9923f" stroke-width="4.84" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="300" cy="115.03999999999999" rx="44" ry="15.84" fill="#e2b264"/>
+<ellipse cx="300" cy="102.72" rx="44" ry="15.84" fill="#e2b264" stroke="#c9923f" stroke-width="3.52"/>
+<path d="M288.56 102.72h22.880000000000003M300 93.03999999999999v20.240000000000002" stroke="#c9923f" stroke-width="4.84" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="300" cy="100.08" rx="44" ry="15.84" fill="#e2b264"/>
+<ellipse cx="300" cy="87.75999999999999" rx="44" ry="15.84" fill="#e2b264" stroke="#c9923f" stroke-width="3.52"/>
+<path d="M288.56 87.75999999999999h22.880000000000003M300 78.08v20.240000000000002" stroke="#c9923f" stroke-width="4.84" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

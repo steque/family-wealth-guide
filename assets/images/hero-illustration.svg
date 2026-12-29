@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="680" height="560" role="img" aria-label="家庭财务规划插画：房子、家人、资产增长图表与储蓄硬币">
+<defs>
+<linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7efe6"/><stop offset="1" stop-color="#f6efe1"/></linearGradient>
+<linearGradient id="hg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2c6a55"/><stop offset="1" stop-color="#6ea887"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="664" height="544" rx="40" fill="url(#hb)"/>
+<circle cx="540" cy="112" r="64" fill="#e2b264" opacity=".55"/>
+<circle cx="112" cy="118" r="34" fill="#94b9a2" opacity=".5"/>
+<path d="M8 420c110-58 214-62 330-24 120 40 228 32 334-18v134H8Z" fill="#c9dccb"/>
+<path d="M8 468c128-52 244-46 366-8 104 32 196 30 298-6v70H8Z" fill="#9fc0a8" opacity=".85"/>
+<g transform="translate(152 298)">
+<g transform="translate(0 0) scale(1.55)">
+<path d="M-62 0 0-56 62 0Z" fill="#e2b264"/>
+<rect x="-46" y="0" width="92" height="62" rx="4" fill="#1f5c4d"/>
+<rect x="-12" y="24" width="24" height="38" rx="3" fill="#fff8ec" opacity=".92"/>
+<rect x="-34" y="12" width="16" height="16" rx="2" fill="#fff8ec" opacity=".8"/>
+<rect x="18" y="12" width="16" height="16" rx="2" fill="#fff8ec" opacity=".8"/>
+</g></g>
+<g transform="translate(80 424) scale(1.2)">
+<path d="M0 0C0-40-6-84 4-128" stroke="#2f6b54" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M0-42C-28-56-44-84-38-108-12-98 2-72 0-42Z" fill="#6ea887"/>
+<path d="M2-70C30-86 46-114 40-140 14-128 0-100 2-70Z" fill="#6ea887" opacity=".85"/>
+<path d="M2-104C-16-118-24-140-18-158-2-146 4-124 2-104Z" fill="#6ea887" opacity=".7"/>
+</g>
+<g transform="translate(372 436) scale(1.35)">
+<circle cx="0" cy="-56" r="22" fill="#1f5c4d"/>
+<path d="M-34 20c0-30 14-50 34-50s34 20 34 50Z" fill="#1f5c4d"/>
+<path d="M-8-42c6-10 22-10 28 0" stroke="#e2b264" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(478 438) scale(1.2)">
+<circle cx="0" cy="-56" r="22" fill="#3c7a63"/>
+<path d="M-34 20c0-30 14-50 34-50s34 20 34 50Z" fill="#3c7a63"/>
+<path d="M-8-42c6-10 22-10 28 0" stroke="#e2b264" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(302 452) scale(1.15)">
+<circle cx="0" cy="-36" r="15" fill="#b8753f"/>
+<path d="M-22 16c0-20 10-34 22-34s22 14 22 34Z" fill="#b8753f"/>
+<path d="M-5-28c4-6 14-6 18 0" stroke="#e2b264" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(498 268)">
+<rect x="-98" y="-128" width="196" height="150" rx="20" fill="#fffaf0" stroke="#d9c9ad" stroke-width="2"/>
+<path d="M-70 0v-34M-34 0v-62M2 0v-46M38 0v-84M74 0v-104" stroke="#2c6a55" stroke-width="14" stroke-linecap="round"/>
+<path d="M-74-46-40-78-4-64 34-98 72-116" stroke="#c9923f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="72" cy="-116" r="6" fill="#c9923f"/>
+</g>
+<g transform="translate(530 448)">
+<ellipse cx="0" cy="34" rx="76" ry="18" fill="#173e33" opacity=".12"/>
+<g>
+<ellipse cx="0" cy="28" rx="34" ry="12.24" fill="#e2b264"/>
+<ellipse cx="0" cy="18.479999999999997" rx="34" ry="12.24" fill="#e2b264" stroke="#c9923f" stroke-width="2.72"/>
+<path d="M-8.84 18.479999999999997h17.68M0 11v15.64" stroke="#c9923f" stroke-width="3.74" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="0" cy="16.439999999999998" rx="34" ry="12.24" fill="#e2b264"/>
+<ellipse cx="0" cy="6.919999999999996" rx="34" ry="12.24" fill="#e2b264" stroke="#c9923f" stroke-width="2.72"/>
+<path d="M-8.84 6.919999999999996h17.68M0 -0.5600000000000023v15.64" stroke="#c9923f" stroke-width="3.74" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="0" cy="4.879999999999999" rx="34" ry="12.24" fill="#e2b264"/>
+<ellipse cx="0" cy="-4.640000000000002" rx="34" ry="12.24" fill="#e2b264" stroke="#c9923f" stroke-width="2.72"/>
+<path d="M-8.84 -4.640000000000002h17.68M0 -12.120000000000001v15.64" stroke="#c9923f" stroke-width="3.74" stroke-linecap="round"/>
+</g>
+<g>
+<ellipse cx="0" cy="-6.68" rx="34" ry="12.24" fill="#e2b264"/>
+<ellipse cx="0" cy="-16.200000000000003" rx="34" ry="12.24" fill="#e2b264" stroke="#c9923f" stroke-width="2.72"/>
+<path d="M-8.84 -16.200000000000003h17.68M0 -23.68v15.64" stroke="#c9923f" stroke-width="3.74" stroke-linecap="round"/>
+</g>
+</g>
+<path transform="translate(258 128) rotate(12) scale(1.05)" d="M0 0C26-34 58-38 78-24 68 6 36 22 0 0Z" fill="#6ea887" opacity="0.8"/>
+<path transform="translate(590 190) rotate(-24) scale(0.85)" d="M0 0C26-34 58-38 78-24 68 6 36 22 0 0Z" fill="#94b9a2" opacity="0.8"/>
+<g transform="translate(92 176)">
+<rect width="170" height="64" rx="16" fill="#fffaf0" stroke="#d9c9ad" stroke-width="2"/>
+<circle cx="32" cy="32" r="15" fill="#e5efe3"/>
+<path d="m25 32 5 5 9-11" stroke="#2c6a55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="58" y="20" width="86" height="9" rx="4.5" fill="#1f5c4d" opacity=".8"/>
+<rect x="58" y="37" width="58" height="8" rx="4" fill="#8aa596"/>
+</g>
+</svg>

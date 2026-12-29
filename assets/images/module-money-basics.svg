@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="家庭财务基础：房屋、账本与平衡">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f5c4d"/><stop offset="1" stop-color="#12392f"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".13"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#dots)"/>
+<circle cx="1040" cy="96" r="210" fill="#ffffff" opacity=".07"/>
+<circle cx="96" cy="616" r="170" fill="#ffffff" opacity=".06"/>
+<ellipse cx="600" cy="548" rx="380" ry="52" fill="#000000" opacity=".14"/>
+<g transform="translate(600 300) scale(1.25)">
+<g transform="translate(-230 40) scale(1.5)">
+<path d="M-62 0 0-56 62 0Z" fill="#e2b264"/>
+<rect x="-46" y="0" width="92" height="62" rx="4" fill="#f6efe1"/>
+<rect x="-12" y="24" width="24" height="38" rx="3" fill="#1f5c4d" opacity=".92"/>
+<rect x="-34" y="12" width="16" height="16" rx="2" fill="#1f5c4d" opacity=".8"/>
+<rect x="18" y="12" width="16" height="16" rx="2" fill="#1f5c4d" opacity=".8"/>
+</g>
+<g transform="translate(10 -40)">
+<rect x="-120" y="-130" width="250" height="220" rx="22" fill="#f6efe1"/>
+<rect x="-88" y="-92" width="120" height="14" rx="7" fill="#1f5c4d" opacity=".85"/>
+<path d="M-88-40h186M-88 0h150M-88 40h170" stroke="#b9a98d" stroke-width="10" stroke-linecap="round"/>
+<circle cx="92" cy="56" r="44" fill="#e2b264"/>
+<path d="M76 56h32M92 40v32" stroke="#6d4a1e" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g transform="translate(260 60)">
+<path d="M0-150v300M-72-112h144" stroke="#e2b264" stroke-width="12" stroke-linecap="round"/>
+<path d="M-72-112-116-10a48 48 0 0 0 92 0Z" fill="#e2b264" opacity=".9"/>
+<path d="M72-112 28-10a48 48 0 0 0 92 0Z" fill="#e2b264" opacity=".9"/>
+</g>
+</g>
+</svg>

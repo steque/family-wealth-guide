@@ -1,0 +1,19 @@
+{
+  "name": "family-wealth-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "家庭财富指南 — 普通家庭的长期财务规划知识平台（静态站点）",
+  "license": "MIT",
+  "scripts": {
+    "assets": "node scripts/make-assets.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "node scripts/serve.mjs",
+    "verify": "node scripts/verify.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

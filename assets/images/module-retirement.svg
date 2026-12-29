@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="养老规划：朝阳、长椅与从容的退休生活">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a5d8a"/><stop offset="1" stop-color="#2c3a5e"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".13"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#dots)"/>
+<circle cx="1040" cy="96" r="210" fill="#ffffff" opacity=".07"/>
+<circle cx="96" cy="616" r="170" fill="#ffffff" opacity=".06"/>
+<ellipse cx="600" cy="548" rx="380" ry="52" fill="#000000" opacity=".14"/>
+<g transform="translate(600 330) scale(1.2)">
+<circle cx="-180" cy="-120" r="112" fill="#e2b264" opacity=".9"/>
+<path d="M-330 130h660" stroke="#f6efe1" stroke-width="8" opacity=".4" stroke-linecap="round"/>
+<g transform="translate(60 70)">
+<rect x="-140" y="-40" width="280" height="22" rx="11" fill="#f6efe1"/>
+<rect x="-120" y="-18" width="14" height="58" fill="#f6efe1" opacity=".8"/>
+<rect x="106" y="-18" width="14" height="58" fill="#f6efe1" opacity=".8"/>
+<rect x="-140" y="-96" width="280" height="17" rx="8.5" fill="#f6efe1" opacity=".85"/>
+<rect x="-120" y="-80" width="12" height="42" fill="#f6efe1" opacity=".7"/>
+<rect x="108" y="-80" width="12" height="42" fill="#f6efe1" opacity=".7"/>
+</g>
+<g transform="translate(-40 108) scale(1.3)">
+<circle cx="0" cy="-56" r="22" fill="#f6efe1"/>
+<path d="M-34 20c0-30 14-50 34-50s34 20 34 50Z" fill="#f6efe1"/>
+<path d="M-8-42c6-10 22-10 28 0" stroke="#e2b264" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(200 108) scale(1.25)">
+<circle cx="0" cy="-56" r="22" fill="#d9d2ee"/>
+<path d="M-34 20c0-30 14-50 34-50s34 20 34 50Z" fill="#d9d2ee"/>
+<path d="M-8-42c6-10 22-10 28 0" stroke="#e2b264" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(310 130) scale(0.95)">
+<path d="M0 0C0-40-6-84 4-128" stroke="#26335a" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M0-42C-28-56-44-84-38-108-12-98 2-72 0-42Z" fill="#aab8dd"/>
+<path d="M2-70C30-86 46-114 40-140 14-128 0-100 2-70Z" fill="#aab8dd" opacity=".85"/>
+<path d="M2-104C-16-118-24-140-18-158-2-146 4-124 2-104Z" fill="#aab8dd" opacity=".7"/>
+</g>
+<g>
+<ellipse cx="-270" cy="110" rx="40" ry="14.399999999999999" fill="#e2b264"/>
+<ellipse cx="-270" cy="98.8" rx="40" ry="14.399999999999999" fill="#e2b264" stroke="#c9923f" stroke-width="3.2"/>
+<path d="M-280.4 98.8h20.8M-270 90v18.400000000000002" stroke="#c9923f" stroke-width="4.4" stroke-linecap="round"/>
+</g>
+</g>
+</svg>
